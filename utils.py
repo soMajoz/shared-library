@@ -11,3 +11,4 @@ def add(a, b):
 
 def get_version():
     return "1.0.0"
+def multiply(a, b): return a * b
